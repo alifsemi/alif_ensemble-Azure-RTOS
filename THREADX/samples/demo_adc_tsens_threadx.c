@@ -36,6 +36,7 @@
 #include "temperature.h"
 
 #include "se_services_port.h"
+#include "board_config.h"
 #include "RTE_Components.h"
 #if defined(RTE_Compiler_IO_STDOUT)
 #include "retarget_stdout.h"
@@ -53,8 +54,8 @@ TX_THREAD               tsens_thread;
 TX_EVENT_FLAGS_GROUP    event_flags_adc;
 
 /* Instance for ADC12 */
-extern ARM_DRIVER_ADC Driver_ADC122;
-static ARM_DRIVER_ADC *ADCdrv = &Driver_ADC122;
+extern ARM_DRIVER_ADC  ARM_Driver_ADC12(BOARD_ADC12_INSTANCE);
+static ARM_DRIVER_ADC *ADCdrv = &ARM_Driver_ADC12(BOARD_ADC12_INSTANCE);
 
 #define TEMPERATURE_SENSOR       ARM_ADC_CHANNEL_6
 #define NUM_CHANNELS             (8)
