@@ -408,6 +408,7 @@
 	<file category="source"       name="THREADX/samples/demo_adc_ext_trigger_threadx.c"		  attr="template" select="ThreadX ADC Extenal Trigger test App"/>
 	<file category="source"       name="THREADX/samples/demo_dac_threadx.c"		  attr="template" select="ThreadX DAC test App"/>
 	<file category="source"       name="THREADX/samples/demo_mipi_csi2_camera_threadx.c"        attr="template" select="ThreadX MIPI CSI2 Image capture App"/>
+	<file category="source"       name="THREADX/samples/demo_jpeg_threadx.c" attr="template" select="ThreadX JPEG Encoder App" condition="E8"/>
 	<file category="source"       name="THREADX/samples/demo_crc_threadx.c"		  attr="template" select="ThreadX CRC testApp"/>
 	<file category="source"       name="THREADX/samples/demo_i3c_i2cmixbus_threadx.c"    attr="template" select="ThreadX I3C/I2C Mix bus testApp"/>
 	<file category="source"       name="THREADX/samples/demo_cmp_threadx.c"	  attr="template" select="ThreadX Comparator testApp"/>
